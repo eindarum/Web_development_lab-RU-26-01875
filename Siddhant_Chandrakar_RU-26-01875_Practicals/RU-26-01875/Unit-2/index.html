@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InnoSpark 2026 - Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="event-header">
+      <h1>InnoSpark 2026 Registration</h1>
+      <p>
+        Annual inter-department innovation and tech fest at Rungta International Skills University, Bhilai.
+        Fill out the form below to register for coding, web design, AI showcase, or technical quiz competitions.
+      </p>
+    </header>
+
+    <form action="#" method="get" class="registration-form">
+      <div class="form-group">
+        <label for="fullname">Participant Name *</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="Enter your full name"
+          minlength="2"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="siddhant.chandrakar@rungta.org"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number *</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="10-digit mobile number"
+          pattern="[0-9]{10}"
+          title="Please enter a valid 10-digit phone number"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="dob">Date of Birth *</label>
+        <input
+          type="date"
+          id="dob"
+          name="dob"
+          max="2026-12-22"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="category">Event Category *</label>
+        <select id="category" name="category" required>
+          <option value="" selected disabled>-- Select an event category --</option>
+          <option value="coding">Competitive Coding</option>
+          <option value="web-design">Web Design Challenge</option>
+          <option value="ai-showcase">AI &amp; Project Showcase</option>
+          <option value="tech-quiz">Technical Quiz</option>
+        </select>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <label class="checkbox-option" for="terms">
+          <input type="checkbox" id="terms" name="terms" required>
+          I accept the event rules, terms, and conditions. *
+        </label>
+      </div>
+
+      <div class="button-group">
+        <button type="submit" class="btn btn-submit">Submit</button>
+        <button type="reset" class="btn btn-reset">Reset</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
